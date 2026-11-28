@@ -1,7 +1,7 @@
 
 TARGET = EBOOT
 OBJS = main.o
-
+LIBS = -lpspgu -lpspgum -lpspge -lpspdisplay
 CFLAGS = -O2 -G0 -Wall
 CXXFLAGS = $(CFLAGS)
 ASFLAGS = $(CFLAGS)
